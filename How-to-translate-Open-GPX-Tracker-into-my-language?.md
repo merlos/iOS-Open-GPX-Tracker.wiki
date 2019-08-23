@@ -28,7 +28,7 @@ If the application is not translated into your language, feel free to help us! I
 In the source code will be relatively fast (1 week or so) but in the app store it may take a little bit more. We typically publish a new version every 4 to 6 months.
 
 ### I have doubts, how can I solve them?
-If you have any doubt about the process, go to the [issues page](/merlos/iOS-Open-GPX-Tracker/issues and create a **New issue** (green button on the left) with the title "Translation into "language" and your question. 
+If you have any doubt about the process, go to the [issues page](/merlos/iOS-Open-GPX-Tracker/issues) and create a **New issue** (green button on the left) with the title "Translation into "language" and your question. 
 
 
 
