@@ -87,3 +87,38 @@ Open GPX Tracker 适合：
 - 简单分享和发送 GPX 文件
 
 请注意： 长期在背景模式下使用手机的卫星定位系统，将会有可能导致电池储存量快速降低。
+
+
+# Spanish
+
+Crea rutas con puntos de interés con soporte de mapas offline. Sin restricciones de tiempo ni anuncios ni subscripciones. 
+
+Open GPX Tracker is ideal para:
+* Viajes (offline, en las áreas del mapa que has navegado)
+* Recopilar y compartir rutas y puntos de interés
+* Crear rutas y puntos de interés para colaborar con Open Street Map
+* Crear archivos GPX para probar tus aplicaciones iOS en Xcode
+  
+Caracterísitcas principales:
+
+* Incluye app para Apple Watch
+* Mapas offline de las zonas visitadas
+* Usar sesiones guardadas y continuar la ruta
+* Recuperar de forma  automática la última sesión 
+* Muestra la información de la ruta en mapa
+* Muestra velocidad, distancia coordenadas y tiempo transcurrido
+* Varios estilos de mapa (Apple Maps, Open Street Maps, Carto DB, Open Topo Maps)
+* Pausar / Reanudar tracking
+* Añadir puntos de interés
+* Añadir puntos de interés con presionando la pantalla.
+* Cambiar el nombre de puntos de interés
+* Desplazar y soltar puntos de interés 
+* Eliminar puntos de interés
+* Compartir y enviar archivos GPX.
+
+Además, open GPX tracker es una aplicación de código abierto.
+
+Ten en cuenta que:
+El uso continuado del GPS disminuye la duración de la batería. 
+
+
