@@ -6,10 +6,13 @@ The current list of languages and the last time they were translated:
 |------------|----------------|------------------------------------|------------------|
 | English    | 1.7.2 (latest) | default language                   | development team |                 
 | Chinese    | 1.7.2 (latest) | [@vincentneo](/vincentneo)         | @vincentneo      | 
-| Finish     | 1.7.2 (latest) | [@Phiilman](/Phiilman)             |                  | 
+| Finnish    | 1.7.2 (latest) | [@Phiilman](/Phiilman)             |                  | 
+| French     | 1.7.2 (latest) | [@m-hefti](/m-hefti)               |                  | 
 | German     | 1.7.2 (latest) | [@nitricware](/nitricware)         | @nitricware      |
+| Russian    | 1.7.2 (latest) | [@NeoFusion](/NeoFusion)           |                  |
 | Spanish    | 1.7.2 (latest) | [@merlos](/merlos)                 | @merlos          |
 | Ukrainian  | 1.7.2 (latest) | [@onix](/onix)                     |                  |
+
 
 If the application is not translated into your language, feel free to help us! It does not require any technical skill, only a couple of hours of your time, and you just need a simple text editor such as Notepad (Windows) or TextEdit (OSX).
 
