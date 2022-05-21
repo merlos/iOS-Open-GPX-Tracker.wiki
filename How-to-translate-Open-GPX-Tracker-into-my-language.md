@@ -12,6 +12,8 @@ The current list of languages and the last time they were translated:
 | Russian    | 1.7.2 (latest) | [@NeoFusion](/NeoFusion)           |                  |
 | Spanish    | 1.7.2 (latest) | [@merlos](/merlos)                 | @merlos          |
 | Ukrainian  | 1.7.2 (latest) | [@onix](/onix)                     |                  |
+| Italian    | 1.7.2 (latest) | Paolo Fehlmann                     |                  |
+
 
 
 If the application is not translated into your language, feel free to help us! It does not require any technical skill, only a couple of hours of your time, and you just need a simple text editor such as Notepad (Windows) or TextEdit (OSX).
